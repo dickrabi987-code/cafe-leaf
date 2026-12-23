@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>cafe-leaf</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <h1 class="header-logo">Café Leaf</h1>
+        <button id="hmb">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav>
+          <ul>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#menu">MENU</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#access">ACCESS</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="section-inner">
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide slide1">
+              <h2>日常に、ひと休みを。</h2>
+              <p>ゆったりと過ごせるカフェ</p>
+            </div>
+            <div class="swiper-slide slide2">
+              <h2>こだわりの一杯。</h2>
+              <p>厳選したコーヒー豆を使用</p>
+            </div>
+            <div class="swiper-slide slide3">
+              <h2>心地よいひととき。</h2>
+              <p>あなたのための特別な空間</p>
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+
+      <section id="about" class="section-inner">
+        <h2>ABOUT</h2>
+        <span>私たちについて</span>
+        <div class="about-content">
+          <div class="about-content-img">
+            <img src="./images/cafe.png" alt="カフェの画像" />
+          </div>
+          <div class="about-content-text">
+            <h3>日常に、小さな幸せを。</h3>
+            <p>
+              Café
+              Leafは、こだわりのコーヒーと心地よい空間を提供するカフェです。ゆったりとした時間をお過ごしください。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section-inner">
+        <h2>MENU</h2>
+        <span>メニュー</span>
+        <div class="menu-tab">
+          <button class="active" data-id="drink">drink</button>
+          <button data-id="dessert">dessert</button>
+          <button data-id="food">food</button>
+        </div>
+
+        <div class="menu-content active" id="drink">
+          <div class="menu-items">
+            <div class="menu-item">
+              <img src="./images/blendcoffee.jpg" alt="ブレンドコーヒー" />
+              <h3>ブレンドコーヒー</h3>
+              <p>450円</p>
+            </div>
+            <div class="menu-item">
+              <img src="./images/カフェラテ.jpg" alt="カフェラテ" />
+              <h3>カフェラテ</h3>
+              <p>550円</p>
+            </div>
+            <div class="menu-item">
+              <img src="./images/紅茶.jpg" alt="紅茶" />
+              <h3>紅茶</h3>
+              <p>450円</p>
+            </div>
+          </div>
+        </div>
+        <div class="menu-content" id="dessert">
+          <div class="menu-items">
+            <div class="menu-item">
+              <img src="./images/チーズケーキ.jpg" alt="チーズケーキ" />
+              <h3>チーズケーキ</h3>
+              <p>500円</p>
+            </div>
+            <div class="menu-item">
+              <img src="./images/チョコケーキ.jpg" alt="チョコケーキ" />
+              <h3>チョコケーキ</h3>
+              <p>550円</p>
+            </div>
+            <div class="menu-item">
+              <img src="./images/プリン.jpg" alt="プリン" />
+              <h3>プリン</h3>
+              <p>400円</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-content" id="food">
+          <div class="menu-items">
+            <div class="menu-item">
+              <img src="./images/サンドイッチ.jpg" alt="サンドイッチ" />
+              <h3>サンドイッチ</h3>
+              <p>650円</p>
+            </div>
+            <div class="menu-item">
+              <img src="./images/トースト.jpg" alt="トースト" />
+              <h3>トースト</h3>
+              <p>450円</p>
+            </div>
+            <div class="menu-item">
+              <img src="./images/パスタ.jpg" alt="パスタ" />
+              <h3>パスタ</h3>
+              <p>850円</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section-inner">
+        <h2>FAQ</h2>
+        <span>よくある質問</span>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button class="accordion-question">営業時間は何時ですか？</button>
+            <div class="accordion-answer">10:00〜18:00です。</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-question">駐車場はありますか？</button>
+            <div class="accordion-answer">無料駐車場がございます。</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-question">予約は必要ですか？</button>
+            <div class="accordion-answer">予約なしでもご利用いただけます。</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="access" class="section-inner">
+        <h2>ACCESS</h2>
+        <span>店舗情報</span>
+        <div class="access-content">
+          <div class="access-info">
+            <p>店名：Café Leaf</p>
+            <p>住所：新潟県糸魚川市</p>
+            <p>営業時間：10:00〜18:00</p>
+            <p>定休日：水曜日</p>
+            <p>駐車場：あり</p>
+          </div>
+          <div class="access-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d204046.0404326899!2d137.7090096102239!3d36.95681702928151!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5ff64455a24e1d77%3A0xb78ccca35fe01e51!2z5paw5r2f55yM57O46a2a5bed5biC!5e0!3m2!1sja!2sjp!4v1797955008237!5m2!1sja!2sjp"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Café Leaf</p>
+    </footer>
+
+    <div class="modal-cover">
+      <div class="modal">
+        <button class="modal-close">✕</button>
+        <img class="modal-img" src="" alt="" />
+        <h2 class="modal-title"></h2>
+        <p class="modal-price"></p>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
